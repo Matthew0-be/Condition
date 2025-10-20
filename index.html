@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lowercase Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="lowercaseconvert">
+        <h1>Lowercase Converter</h1>
+        <input type="text" placeholder="Enter your address" id="address">
+        <button onclick="convertToLowercase()">Submit</button>
+        <div id="showAnswer">Check out</div>
+    </div>
+
+    <div id="spaceRemover">
+        <h1>Extra Space Remover</h1>
+        <textarea id="essay" placeholder="Paste your essay here"></textarea>
+        <button onclick="removeExtraSpaces()">Submit</button>
+        <div id="showResult">Result will appear here</div>
+    </div>
+
+    <div>
+        <h3>Know your weight status</h3>
+        <input type="number" placeholder="Height (in metres)" id="height">
+        <input type="number" placeholder="Weight (in Kilograms)" id="weight">
+        <button onclick="checkBMI()">Check</button>
+        <div id="showStatus">Check your condition here</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
